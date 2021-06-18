@@ -1,10 +1,10 @@
-**[[Home]]**
+### [[Home]]
 
-**Items**
+### [[Items]]
 * [[Honey Apple]]
 * [[Honey Bread]]
 * [[Glazed Porkchop]]
 
-**Blocks**
+### [[Blocks]]
 * [[Beehive]]
 * [[Crystallized Honey Block]]
