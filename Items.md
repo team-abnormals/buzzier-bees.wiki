@@ -7,6 +7,6 @@
 * Bottle of Bee
 * Bottle of Silverfish
 * Bottle of Endermite
-# Misc
+### Misc
 * Four Leaf Clover
 * Honeycomb Banner Pattern
