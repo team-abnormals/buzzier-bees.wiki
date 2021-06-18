@@ -1,1 +1,1 @@
-Welcome to the buzzier-bees wiki!
+Welcome to the Buzzier Bees wiki!
