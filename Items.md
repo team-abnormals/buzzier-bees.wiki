@@ -1,5 +1,3 @@
-# Items
-
 * Honey Apple
 * Honey Bread
 * Glazed Porkchop
